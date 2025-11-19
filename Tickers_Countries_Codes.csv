@@ -1,0 +1,1001 @@
+Ticker,Country,Country Code
+AAPL,United States,US
+NVDA,United States,US
+MSFT,United States,US
+AMZN,United States,US
+GOOG,United States,US
+GOOGL,United States,US
+META,United States,US
+BRK.A,Brak danych,ND
+BRK.B,Brak danych,ND
+AVGO,United States,US
+TSLA,United States,US
+LLY,United States,US
+TSM,Taiwan,TW
+WMT,United States,US
+JPM,United States,US
+V,United States,US
+MA,United States,US
+XOM,United States,US
+ORCL,United States,US
+COST,United States,US
+UNH,United States,US
+NFLX,United States,US
+PG,United States,US
+NVO,Denmark,DK
+JNJ,United States,US
+HD,United States,US
+ABBV,United States,US
+BAC,United States,US
+SAP,Germany,DE
+BABA,China,CN
+KO,United States,US
+TMUS,United States,US
+ASML,Netherlands,NL
+CRM,United States,US
+CVX,United States,US
+CSCO,United States,US
+WFC,United States,US
+TM,Japan,JP
+PM,United States,US
+IBM,United States,US
+ABT,United States,US
+AZN,United Kingdom,GB
+MRK,United States,US
+ACN,Ireland,IE
+MCD,United States,US
+LIN,United Kingdom,GB
+GE,United States,US
+NVS,Switzerland,CH
+MS,United States,US
+PLTR,United States,US
+AXP,United States,US
+PEP,United States,US
+ISRG,United States,US
+HSBC,United Kingdom,GB
+SHEL,United Kingdom,GB
+DIS,United States,US
+GS,United States,US
+TMO,United States,US
+BX,United States,US
+NOW,United States,US
+T,United States,US
+ADBE,United States,US
+VZ,United States,US
+TXN,United States,US
+QCOM,United States,US
+RTX,United States,US
+INTU,United States,US
+RY,Canada,CA
+PDD,Ireland,IE
+AMD,United States,US
+AMGN,United States,US
+CAT,United States,US
+SPGI,United States,US
+PGR,United States,US
+BKNG,United States,US
+UBER,United States,US
+SONY,Japan,JP
+BSX,United States,US
+C,United States,US
+MUFG,Japan,JP
+HDB,India,IN
+SYK,United States,US
+BLK,United States,US
+UNP,United States,US
+DHR,United States,US
+PFE,United States,US
+SHOP,Canada,CA
+NEE,United States,US
+SCHW,United States,US
+ARM,United Kingdom,GB
+UL,United Kingdom,GB
+TJX,United States,US
+LOW,United States,US
+GILD,United States,US
+HON,United States,US
+SNY,France,FR
+TTE,France,FR
+AMAT,United States,US
+CMCSA,United States,US
+DE,United States,US
+BA,United States,US
+FI,United States,US
+SBUX,United States,US
+BHP,Australia,AU
+ADP,United States,US
+PANW,United States,US
+COP,United States,US
+VRTX,United States,US
+SPOT,Luxembourg,LU
+KKR,United States,US
+NKE,United States,US
+BMY,United States,US
+BUD,Belgium,BE
+ANET,United States,US
+ETN,Ireland,IE
+MDT,Ireland,IE
+PLD,United States,US
+MMC,United States,US
+ADI,United States,US
+APP,United States,US
+CB,Switzerland,CH
+MELI,Uruguay,UY
+UBS,Switzerland,CH
+MU,United States,US
+RIO,United Kingdom,GB
+TD,Canada,CA
+LMT,United States,US
+INTC,United States,US
+LRCX,United States,US
+UPS,United States,US
+SMFG,Japan,JP
+ICE,United States,US
+IBN,India,IN
+SAN,Spain,ES
+WELL,United States,US
+SO,United States,US
+CRWD,United States,US
+KLAC,United States,US
+AMT,United States,US
+MO,United States,US
+BAM,Canada,CA
+WM,United States,US
+GEV,United States,US
+ENB,Canada,CA
+MCO,United States,US
+CME,United States,US
+SHW,United States,US
+ELV,United States,US
+DUK,United States,US
+RELX,United Kingdom,GB
+PBR,Brazil,BR
+PBR.A,Brak danych,ND
+EQIX,United States,US
+ABNB,United States,US
+AON,Ireland,IE
+BN,Canada,CA
+PH,United States,US
+BP,United Kingdom,GB
+BTI,United Kingdom,GB
+APO,United States,US
+FTNT,United States,US
+CI,United States,US
+AJG,United States,US
+DASH,United States,US
+INFY,India,IN
+RACE,Italy,IT
+CTAS,United States,US
+MMM,United States,US
+MDLZ,United States,US
+CVS,United States,US
+HCA,United States,US
+CEG,United States,US
+MRVL,United States,US
+APH,United States,US
+TRI,Canada,CA
+TT,Ireland,IE
+MCK,United States,US
+BBVA,Spain,ES
+DELL,United States,US
+ORLY,United States,US
+MAR,United States,US
+ITW,United States,US
+REGN,United States,US
+COF,United States,US
+ECL,United States,US
+GSK,United Kingdom,GB
+TDG,United States,US
+BMO,Canada,CA
+TEAM,Australia,AU
+PNC,United States,US
+ZTS,United States,US
+SE,Singapore,SG
+EOG,United States,US
+CL,United States,US
+SCCO,United States,US
+RSG,United States,US
+USB,United States,US
+CMG,United States,US
+CP,Canada,CA
+EPD,United States,US
+SNPS,United States,US
+MSI,United States,US
+MFG,Japan,JP
+WDAY,United States,US
+PYPL,United States,US
+APD,United States,US
+SPG,United States,US
+CRH,Ireland,IE
+CDNS,United States,US
+EMR,United States,US
+WMB,United States,US
+GD,United States,US
+NOC,United States,US
+MSTR,United States,US
+RCL,United States,US
+ET,United States,US
+NTES,China,CN
+BDX,United States,US
+CNI,Canada,CA
+HLT,United States,US
+BNS,Canada,CA
+BK,United States,US
+JD,China,CN
+FDX,United States,US
+EQNR,Norway,NO
+ROP,United States,US
+CSX,United States,US
+ADSK,United States,US
+DEO,United Kingdom,GB
+NGG,United Kingdom,GB
+CNQ,Canada,CA
+SNOW,United States,US
+TFC,United States,US
+AFL,United States,US
+KMI,United States,US
+OKE,United States,US
+TRV,United States,US
+AZO,United States,US
+MET,United States,US
+CHTR,United States,US
+CM,Canada,CA
+TGT,United States,US
+CARR,United States,US
+NXPI,Netherlands,NL
+NU,Brazil,BR
+BCS,United Kingdom,GB
+JCI,Ireland,IE
+SLB,United States,US
+AEP,United States,US
+PCAR,United States,US
+NSC,United States,US
+LYG,United Kingdom,GB
+COIN,United States,US
+ING,Netherlands,NL
+FCX,United States,US
+HWM,United States,US
+DLR,United States,US
+PSA,United States,US
+PAYX,United States,US
+CPRT,United States,US
+MPLX,United States,US
+ARES,United States,US
+MFC,Canada,CA
+ITUB,Brazil,BR
+PSX,United States,US
+ALL,United States,US
+AMP,United States,US
+CMI,United States,US
+CVNA,United States,US
+MNST,United States,US
+O,United States,US
+NET,United States,US
+LNG,United States,US
+FLUT,Ireland,IE
+GWW,United States,US
+DFS,United States,US
+WCN,Canada,CA
+COR,United States,US
+AEM,Canada,CA
+GM,United States,US
+NEM,United States,US
+D,United States,US
+NWG,United Kingdom,GB
+SU,Canada,CA
+SRE,United States,US
+AIG,United States,US
+NDAQ,United States,US
+ALC,Switzerland,CH
+MPC,United States,US
+KR,United States,US
+KMB,United States,US
+VST,United States,US
+E,Italy,IT
+OXY,United States,US
+TEL,Ireland,IE
+ROST,United States,US
+TAK,Japan,JP
+HOOD,United States,US
+MSCI,United States,US
+HLN,United Kingdom,GB
+HES,United States,US
+KDP,United States,US
+FANG,United States,US
+FICO,United States,US
+AMX,Mexico,MX
+LULU,Canada,CA
+TRP,Canada,CA
+CPNG,United States,US
+GRMN,Switzerland,CH
+EXC,United States,US
+KVUE,United States,US
+BKR,United States,US
+AME,United States,US
+CTVA,United States,US
+TRGP,United States,US
+YUM,United States,US
+GLW,United States,US
+FAST,United States,US
+DB,Germany,DE
+HMC,Japan,JP
+EW,United States,US
+URI,United States,US
+VALE,Brazil,BR
+CTSH,United States,US
+CBRE,United States,US
+GEHC,United States,US
+RBLX,United States,US
+VLO,United States,US
+XYZ,United States,US
+PEG,United States,US
+AXON,United States,US
+VRSK,United States,US
+XEL,United States,US
+CCI,United States,US
+DHI,United States,US
+PRU,United States,US
+CCEP,United Kingdom,GB
+DDOG,United States,US
+OTIS,United States,US
+PWR,United States,US
+DAL,United States,US
+LHX,United States,US
+ARGX,Netherlands,NL
+HUBS,United States,US
+IT,United States,US
+F,United States,US
+TCOM,Singapore,SG
+STLA,Netherlands,NL
+ODFL,United States,US
+TTWO,United States,US
+ETR,United States,US
+A,United States,US
+FIS,United States,US
+VRT,United States,US
+IDXX,United States,US
+VEEV,United States,US
+SYY,United States,US
+KHC,United States,US
+TTD,United States,US
+HEI,United States,US
+WIT,India,IN
+FERG,United States,US
+PCG,United States,US
+VG,United States,US
+DXCM,United States,US
+IMO,Canada,CA
+HSY,United States,US
+ED,United States,US
+ACGL,Bermuda,BM
+EA,United States,US
+DD,United States,US
+VICI,United States,US
+RMD,United States,US
+EXR,United States,US
+IR,United States,US
+WTW,United Kingdom,GB
+OWL,United States,US
+HIG,United States,US
+WEC,United States,US
+FER,Netherlands,NL
+BRO,United States,US
+VMC,United States,US
+IQV,United States,US
+GIS,United States,US
+ROK,United States,US
+LYV,United States,US
+LEN,United States,US
+LEN.B,Brak danych,ND
+LI,China,CN
+NUE,United States,US
+CQP,United States,US
+WPM,Canada,CA
+ABEV,Brazil,BR
+GOLD,Canada,CA
+AVB,United States,US
+HPQ,United States,US
+HUM,United States,US
+CCL,United States,US
+TPL,United States,US
+BIDU,China,CN
+UAL,United States,US
+TW,United States,US
+WAB,United States,US
+LVS,United States,US
+ALNY,United States,US
+MTB,United States,US
+CUK,United States,US
+SLF,Canada,CA
+XYL,United States,US
+STZ,United States,US
+MCHP,United States,US
+RJF,United States,US
+CSGP,United States,US
+CAH,United States,US
+EBAY,United States,US
+MPWR,United States,US
+ZS,United States,US
+CHT,Taiwan,TW
+EFX,United States,US
+VTR,United States,US
+MLM,United States,US
+WDS,Australia,AU
+ONC,Cayman Islands,KY
+RDDT,United States,US
+IP,United States,US
+FMX,Mexico,MX
+TSCO,United States,US
+QSR,Canada,CA
+ANSS,United States,US
+CNC,United States,US
+EQR,United States,US
+FITB,United States,US
+EQT,United States,US
+K,United States,US
+STT,United States,US
+WBD,United States,US
+KEYS,United States,US
+HEI.A,Brak danych,ND
+BR,United States,US
+ERIC,Sweden,SE
+IOT,United States,US
+BEKE,China,CN
+FCNCA,United States,US
+SMCI,United States,US
+SW,Ireland,IE
+DTE,United States,US
+IRM,United States,US
+LPLA,United States,US
+FTV,United States,US
+DOV,United States,US
+FCNCO,United States,US
+DOW,United States,US
+FNV,Canada,CA
+AEE,United States,US
+CHD,United States,US
+EL,United States,US
+NOK,Finland,FI
+HPE,United States,US
+MTD,United States,US
+RKT,United States,US
+TYL,United States,US
+AWK,United States,US
+PPG,United States,US
+NTR,Canada,CA
+FOXA,United States,US
+CPAY,United States,US
+TEF,Spain,ES
+GPN,United States,US
+PPL,United States,US
+EXPE,United States,US
+CVE,Canada,CA
+GIB,Canada,CA
+TKO,United States,US
+PHG,Netherlands,NL
+FOX,United States,US
+ROL,United States,US
+GDDY,United States,US
+PINS,United States,US
+VLTO,United States,US
+NTAP,United States,US
+LYB,United States,US
+PUK,Hong Kong,HK
+MKL,United States,US
+CHKP,Israel,IL
+WSM,United States,US
+CDW,United States,US
+ATO,United States,US
+STM,Netherlands,NL
+TU,Canada,CA
+HBAN,United States,US
+IX,Japan,JP
+WRB,United States,US
+TDY,United States,US
+DVN,United States,US
+FWONA,United States,US
+TROW,United States,US
+RYAAY,Ireland,IE
+SBAC,United States,US
+SYF,United States,US
+MT,Luxembourg,LU
+ES,United States,US
+EXE,United States,US
+HAL,United States,US
+DRI,United States,US
+ZM,United States,US
+IBKR,United States,US
+ASX,Taiwan,TW
+FWONK,United States,US
+ADM,United States,US
+WAT,United States,US
+VRSN,United States,US
+CINF,United States,US
+FE,United States,US
+TOST,United States,US
+SSNC,United States,US
+GFS,United States,US
+LII,United States,US
+CNP,United States,US
+VOD,United Kingdom,GB
+FTS,Canada,CA
+NRG,United States,US
+CBOE,United States,US
+WY,United States,US
+STE,United States,US
+MKC,United States,US
+CMS,United States,US
+NVR,United States,US
+DKNG,United States,US
+STX,Singapore,SG
+NTRA,United States,US
+NTRS,United States,US
+TSN,United States,US
+MKC.V,Brak danych,ND
+XPEV,China,CN
+RF,United States,US
+BCE,Canada,CA
+DECK,United States,US
+PHM,United States,US
+VIK,Bermuda,BM
+KB,South Korea,KR
+PBA,Canada,CA
+ERIE,United States,US
+LH,United States,US
+EC,Colombia,CO
+ZBH,United States,US
+TECK,Canada,CA
+NTNX,United States,US
+IFF,United States,US
+BIIB,United States,US
+UI,United States,US
+STLD,United States,US
+AFRM,United States,US
+TME,China,CN
+ON,United States,US
+TPG,United States,US
+BBD,Brazil,BR
+BBDO,Brazil,BR
+INVH,United States,US
+MDB,United States,US
+CTRA,United States,US
+ESS,United States,US
+HUBB,United States,US
+GRAB,Singapore,SG
+TS,Luxembourg,LU
+MAA,United States,US
+CFG,United States,US
+NMR,Japan,JP
+KSPI,Kazakhstan,KZ
+PTC,United States,US
+PFG,United States,US
+EIX,United States,US
+IHG,United Kingdom,GB
+CCJ,Canada,CA
+RPRX,United States,US
+TEVA,Israel,IL
+DGX,United States,US
+BBY,United States,US
+AER,Ireland,IE
+KEY,United States,US
+CLX,United States,US
+WSO,United States,US
+PKG,United States,US
+YUMC,China,CN
+EME,United States,US
+Z,United States,US
+NI,United States,US
+WSO.B,Brak danych,ND
+CRBG,United States,US
+RBA,United States,US
+RYAN,United States,US
+PODD,United States,US
+TWLO,United States,US
+TRU,United States,US
+KOF,Mexico,MX
+ZG,United States,US
+TER,United States,US
+LUV,United States,US
+PSTG,United States,US
+DKS,United States,US
+L,United States,US
+BAX,United States,US
+COO,United States,US
+CG,United States,US
+CYBR,Israel,IL
+TRMB,United States,US
+WMG,United States,US
+TPR,United States,US
+SNA,United States,US
+WDC,United States,US
+DT,United States,US
+SUI,United States,US
+ARE,United States,US
+GFL,Canada,CA
+FDS,United States,US
+SNAP,United States,US
+JBL,United States,US
+DUOL,United States,US
+BSBR,Brazil,BR
+LDOS,United States,US
+GPC,United States,US
+FFIV,United States,US
+GEN,United States,US
+FNF,United States,US
+GWRE,United States,US
+RL,United States,US
+EQH,United States,US
+ULTA,United States,US
+DOCU,United States,US
+UMC,Taiwan,TW
+AZPN,United States,US
+NWS,United States,US
+GFI,South Africa,ZA
+DPZ,United States,US
+SHG,South Korea,KR
+MOH,United States,US
+LNT,United States,US
+USFD,United States,US
+DG,United States,US
+ZBRA,United States,US
+AS,Finland,FI
+EXPD,United States,US
+UDR,United States,US
+OMC,United States,US
+FSLR,United States,US
+BLDR,United States,US
+NWSA,United States,US
+JBHT,United States,US
+MAS,United States,US
+WST,United States,US
+CNH,United Kingdom,GB
+RS,United States,US
+SOFI,United States,US
+YPF,Argentina,AR
+ZTO,China,CN
+DLTR,United States,US
+RPM,United States,US
+LOGI,Switzerland,CH
+EVRG,United States,US
+OKTA,United States,US
+J,United States,US
+BF.A,Brak danych,ND
+BF.B,Brak danych,ND
+FUTU,Hong Kong,HK
+ARCC,United States,US
+ICLR,Ireland,IE
+PNR,United Kingdom,GB
+RCI,Canada,CA
+BURL,United States,US
+HRL,United States,US
+ONON,Switzerland,CH
+WES,United States,US
+ENTG,United States,US
+CHWY,United States,US
+MNDY,Israel,IL
+CASY,United States,US
+APTV,Switzerland,CH
+BEP,Canada,CA
+TLK,Indonesia,ID
+CSL,United States,US
+LINE,United States,US
+AMH,United States,US
+AU,United States,US
+EG,Bermuda,BM
+SN,United States,US
+AVY,United States,US
+BIP,Bermuda,BM
+FLEX,United States,US
+BALL,United States,US
+KIM,United States,US
+IEX,United States,US
+EBR,Brazil,BR
+PKX,South Korea,KR
+GGG,United States,US
+AMCR,Switzerland,CH
+BAP,Peru,PE
+UNM,United States,US
+GMAB,Denmark,DK
+XPO,United States,US
+INSM,United States,US
+SOLV,United States,US
+SFM,United States,US
+DOC,United States,US
+ILMN,United States,US
+WLK,United States,US
+INCY,United States,US
+HOLX,United States,US
+BAH,United States,US
+UTHR,United States,US
+EDR,United States,US
+ALGN,United States,US
+PAA,United States,US
+GLPI,United States,US
+SYM,United States,US
+WPC,United States,US
+VIV,Brazil,BR
+JHX,Ireland,IE
+BROS,United States,US
+BSY,United States,US
+FMS,Germany,DE
+SMMT,United States,US
+REG,United States,US
+MBLY,Israel,IL
+UHAL,United States,US
+ELS,United States,US
+ITCI,United States,US
+ESLT,Israel,IL
+JEF,United States,US
+KGC,Canada,CA
+RIVN,United States,US
+RVTY,United States,US
+H,United States,US
+FTAI,United States,US
+DOCS,United States,US
+CF,United States,US
+SAIL,United States,US
+BCH,Chile,CL
+TXT,United States,US
+CPT,United States,US
+SWK,United States,US
+BJ,United States,US
+MORN,United States,US
+OC,United States,US
+RGA,United States,US
+BMRN,United States,US
+POOL,United States,US
+ACM,United States,US
+CNA,United States,US
+FIX,United States,US
+EWBC,United States,US
+CLS,Canada,CA
+RTO,United Kingdom,GB
+PRMB,United States,US
+PFGC,United States,US
+JLL,United States,US
+PPC,United States,US
+ALAB,United States,US
+THC,United States,US
+KMX,United States,US
+SNN,United Kingdom,GB
+AUR,United States,US
+NLY,United States,US
+LAMR,United States,US
+TAP.A,Brak danych,ND
+JKHY,United States,US
+UHS,United States,US
+UHAL.B,Brak danych,ND
+TAP,United States,US
+RBRK,United States,US
+BXP,United States,US
+ROKU,United States,US
+FTI,United States,US
+MRNA,United States,US
+PAYC,United States,US
+SUZ,Brazil,BR
+YMM,China,CN
+COHR,United States,US
+EPAM,United States,US
+ACI,United States,US
+CAG,United States,US
+HLI,United States,US
+COKE,United States,US
+NDSN,United States,US
+JNPR,United States,US
+CW,United States,US
+CHRW,United States,US
+AKAM,United States,US
+TXRH,United States,US
+CPB,United States,US
+SNX,United States,US
+DVA,United States,US
+LBRDK,United States,US
+PCOR,United States,US
+LECO,United States,US
+SCI,United States,US
+AVTR,United States,US
+NBIX,United States,US
+SJM,United States,US
+ITT,United States,US
+VTRS,United States,US
+PCTY,United States,US
+RNR,Bermuda,BM
+CLH,United States,US
+HTHT,China,CN
+SBS,Brazil,BR
+SQM,Chile,CL
+LBRDA,United States,US
+HST,United States,US
+WIX,Israel,IL
+ALLY,United States,US
+CIEN,United States,US
+PR,United States,US
+AR,United States,US
+OVV,United States,US
+EMN,United States,US
+GME,United States,US
+RBC,United States,US
+SGI,United States,US
+TOL,United States,US
+PAG,United States,US
+KVYO,United States,US
+ALLE,Ireland,IE
+PSO,United Kingdom,GB
+FHN,United States,US
+CAVA,United States,US
+APG,United States,US
+PEN,United States,US
+WWD,United States,US
+GMED,United States,US
+CFLT,United States,US
+ESTC,Netherlands,NL
+SAIA,United States,US
+LKQ,United States,US
+MANH,United States,US
+PNW,United States,US
+U,United States,US
+MGA,Canada,CA
+ULS,United States,US
+SF,United States,US
+CIB,Colombia,CO
+RDY,India,IN
+CART,United States,US
+EXEL,United States,US
+GGAL,Argentina,AR
+AIZ,United States,US
+OHI,United States,US
+NCLH,United States,US
+SWKS,United States,US
+RKLB,United States,US
+FND,United States,US
+BEN,United States,US
+WPP,United Kingdom,GB
+BSAC,Chile,CL
+KEP,South Korea,KR
+NIO,China,CN
+AFG,United States,US
+MRNO,United Kingdom,GB
+GL,United States,US
+MMYT,India,IN
+SRPT,United States,US
+WTRG,United States,US
+CCK,United States,US
+GTLB,United States,US
+MTZ,United States,US
+STN,Canada,CA
+SEIC,United States,US
+NVT,United Kingdom,GB
+AEG,Netherlands,NL
+CNM,United States,US
+EHC,United States,US
+MASI,United States,US
+IPG,United States,US
+EVR,United States,US
+MEDP,United States,US
+SSB,United States,US
+CRS,United States,US
+KNSL,United States,US
+MGM,United States,US
+BNT,Bermuda,BM
+WBA,United States,US
+DAY,United States,US
+DOX,United States,US
+AGI,Canada,CA
+TECH,United States,US
+VNOM,United States,US
+HIMS,United States,US
+VFC,United States,US
+LTM,Chile,CL
+BG,United States,US
+PAC,Mexico,MX
+ATR,United States,US
+AAL,United States,US
+ARMK,United States,US
+TEM,United States,US
+TLN,United States,US
+WBS,United States,US
+RGLD,United States,US
+CRDO,Cayman Islands,KY
+UWMC,United States,US
+REXR,United States,US
+CUBE,United States,US
+AOS,United States,US
+DSGX,Canada,CA
+ALTR,United States,US
+BWXT,United States,US
+WAL,United States,US
+BIRK,United Kingdom,GB
+PCVX,United States,US
+NICE,Israel,IL
+AIT,United States,US
+PRI,United States,US
+ORI,United States,US
+WYNN,United States,US
+LNW,United States,US
+CX,Mexico,MX
+DTM,United States,US
+AGNC,United States,US
+AYI,United States,US
+EGP,United States,US
+SARO,United States,US
+SKX,United States,US
+HQY,United States,US
+HAS,United States,US
+CR,United States,US
+G,Bermuda,BM
+MUSA,United States,US
+ASND,Denmark,DK
+RGEN,United States,US
+ALB,United States,US
+LAD,United States,US
+MLI,United States,US
+OGE,United States,US
+PAAS,Canada,CA
+FRHC,Kazakhstan,KZ
+HSIC,United States,US
+BRBR,United States,US
+EXAS,United States,US
+FRT,United States,US
+FYBR,United States,US
+HESM,United States,US
+ALK,United States,US
+WCC,United States,US
+BIO.B,Brak danych,ND
+X,United States,US
+BLD,United States,US
+KD,United States,US
+MIDD,United States,US
+FOUR,United States,US
+AA,United States,US
+WF,South Korea,KR
+JAZZ,Ireland,IE
+RRC,United States,US
+CFR,United States,US
+WMS,United States,US
+KNTK,United States,US
+PNFP,United States,US
+BILI,China,CN
+GAP,United States,US
+ALSN,United States,US
+CBSH,United States,US
+HLNE,United States,US
+RRX,United States,US
+CHDN,United States,US
+BIO,United States,US
+CHE,United States,US
+LSCC,United States,US
+VNO,United States,US
+SATS,United States,US
+MTSI,United States,US
+TTAN,United States,US
+CRL,United States,US
+WH,United States,US
+BRX,United States,US
+CMA,United States,US
+VIPS,China,CN
+VFS,Vietnam,VN
+SKM,South Korea,KR
+QGEN,Netherlands,NL
+BERY,United States,US
+GIL,Canada,CA
+INGR,United States,US
+ENPH,United States,US
+WTFC,United States,US
+GNRC,United States,US
+ASR,Mexico,MX
+SFD,United States,US
+KT,South Korea,KR
+ATI,United States,US
+TAL,China,CN
+MTCH,United States,US
+SIRI,United States,US
+NBIS,Netherlands,NL
+DCI,United States,US
+TTC,United States,US
+KNX,United States,US
+FBIN,United States,US
+FSV,Canada,CA
+MOS,United States,US
+AXS,Bermuda,BM
+DBX,United States,US
+ZION,United States,US

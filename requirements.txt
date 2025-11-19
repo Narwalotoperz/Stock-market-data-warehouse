@@ -1,0 +1,6 @@
+yfinance
+pandas
+sqlalchemy
+numpy
+snowflake-sqlalchemy
+snowflake-connector-python
